@@ -117,11 +117,22 @@ Frontend runs at `http://localhost:3000`
 ## Screenshots
 
 > Add screenshots of your dashboard, booking page, and admin panel here.
+> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/73440c55-de8a-41d2-8377-ac55a20006bc" />
+
+> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9c1ddc95-6cbb-49f5-93d8-df5825b3fe03" />
+
+> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/97b54246-0356-4932-b524-5a56ef92f440" />
+
+> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/70e7546e-3a48-4723-ae0e-c4c239b043b3" />
+
+> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7934bf44-cf36-4302-8dd1-a191fc19a443" />
+
+
 
 ## Course Information
 
 **Course:** CSE3100 — Software Project 1  
-**University:** [Your University Name]  
+**University:** Pabna Univwrsity of Science and Technology 
 **Semester:** 3rd Year, 1st Semester
 
 ## License
